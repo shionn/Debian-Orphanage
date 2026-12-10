@@ -35,6 +35,7 @@ sudo apt update
 - Echoes of the forgotten deep
 - Epic https://launcher.epicgames.com/ ? https://launcher-public-service-prod06.ol.epicgames.com/launcher/api/installer/download/EpicGamesLauncher-x86_64.deb
 - gog galaxy ? 
+- https://github.com/VSCodium/vscodium/releases
 
 # Construction
 
