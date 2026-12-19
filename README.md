@@ -21,7 +21,6 @@ sudo apt update
 - [FreeTube](https://freetubeapp.io/)
 - [Heroic Game Launcher](https://heroicgameslauncher.com/)
 - [GameLauncher](https://github.com/shionn/GameLauncher)
-- [GE-Proton 9/10/11](https://github.com/GloriousEggroll/proton-ge-custom)
 - [Godot4](https://godotengine.org/fr/)
 - [Hydra Launcher](https://hydralauncher.gg/)
 - [Hyprshot](https://github.com/Gustash/Hyprshot)
@@ -36,6 +35,11 @@ sudo apt update
 - Epic https://launcher.epicgames.com/ ? https://launcher-public-service-prod06.ol.epicgames.com/launcher/api/installer/download/EpicGamesLauncher-x86_64.deb
 - gog galaxy ? 
 - https://github.com/VSCodium/vscodium/releases
+
+## Contenu retirer :
+
+- [GE-Proton 9/10/11](https://github.com/GloriousEggroll/proton-ge-custom) : Ne fonctionne pas si installer dans /usr
+ 
 
 # Construction
 
